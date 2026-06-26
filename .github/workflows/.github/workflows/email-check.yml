@@ -1,0 +1,14 @@
+name: Email Verification
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "23f1002228@ds.study.iitm.ac.in"
+        run: echo "Hello, world!"
